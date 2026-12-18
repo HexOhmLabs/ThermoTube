@@ -1,5 +1,5 @@
 # HexOhm ThermoTube
-
+![ThermoTube demonstration](ThermoTube-demo.gif)
 An Arduino-based tube thermometer using a DS18B20 temperature sensor, a 72×40 SSD1315 OLED and a 15-pixel WS2812 RGB LED bar.
 
 This repository packages the supplied `thermo_barCF.ino` firmware with hardware and operating documentation. The firmware is retained as supplied; no behavioural or hardware changes have been made in this release package.
