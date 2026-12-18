@@ -97,7 +97,8 @@ HexOhm-ThermoTube/
 
 ## Original project
 
-Based on the ThermoTube project published on Instructables. The original project and its author should be credited in any public release derived from it. Confirm the original author's reuse terms before redistributing source, photographs, diagrams or enclosure files.
+Based on the [original project on Instructables](https://www.instructables.com/ThermoTube-for-Arduino-Using-ATmega286-046-Inch-Lc/).
+The original project and its author should be credited in any public release derived from it. Confirm the original author's reuse terms before redistributing source, photographs, diagrams or enclosure files.
 
 ## License
 
